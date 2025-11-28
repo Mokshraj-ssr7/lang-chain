@@ -48,7 +48,4 @@ python main.py
 - `test_dataset.json` - 25 test questions
 - `requirements.txt` - Python dependencies
 
-## 👤 Author
 
-**Internship Assignment for Kalpit Pvt Ltd, UK**  
-Contact: kalpiksingh2005@gmail.com
